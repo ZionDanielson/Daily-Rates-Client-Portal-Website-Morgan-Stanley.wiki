@@ -1,12 +1,12 @@
 # **Daily Rates Client Portal Website (Morgan Stanley)**
 
-ZION J. DANIELSON | Software Developer Apprentice
+ZION J. DANIELSON | Developer Apprentice
 
 **This GitHub repository is dedicated to the design of a Morgan Stanley Wealth Management Client Portal.
 This portal is designed for users to login and check the Daily Index Rates for companies.
 The design prioritizes user-centricity, data visualization, and branding consistency.
 Key design elements include a user-friendly interface, visualizations for financial data, a thoughtfully chosen color palette, and clear typography.
-Our goal is to enhance user engagement, promote informed financial decisions, display exceptional design and list financial data.**
+Our goal is to enhance user engagement, promote informed financial decisions, display exceptional design and list financial data with API.**
 
 ## Breakdown: What does my process look like?
 
